@@ -7,7 +7,7 @@ NearPick은 지역 기반 실시간 인기 상품을 예약 또는 선착순으�
 
 
 ## ERD
-[ERD 보기](https://github.com/f-lab-edu/near-pick/wiki/1.-ERD)
+[1. ERD](https://github.com/f-lab-edu/near-pick/wiki/1.-ERD)
 
 ## Feature Specification
-[Feature Specification 보기](https://github.com/f-lab-edu/near-pick/wiki/2.-Feature-Specification)
+[2. Feature Specification](https://github.com/f-lab-edu/near-pick/wiki/2.-Feature-Specification)

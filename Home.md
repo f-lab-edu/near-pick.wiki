@@ -11,3 +11,5 @@ NearPick은 지역 기반 실시간 인기 상품을 예약 또는 선착순으�
 
 ## Feature Specification
 [2. Feature Specification](https://github.com/f-lab-edu/near-pick/wiki/2.-Feature-Specification)
+
+## Technology used 

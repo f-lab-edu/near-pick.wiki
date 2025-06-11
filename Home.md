@@ -15,3 +15,7 @@ NearPick은 지역 기반 실시간 인기 상품을 예약 또는 선착순으�
 ## Technology used 
 [3. Technology used](https://github.com/f-lab-edu/near-pick/wiki/3.-Technology-used)
 
+
+## System Architecture & Purchase Flow
+
+[4. System Architecture & Purchase Flow](https://github.com/f-lab-edu/near-pick/wiki/4.-System-Architecture-&-Purchase-Flow)
